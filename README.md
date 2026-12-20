@@ -1,6 +1,5 @@
 ## yt-dlpGUI
-this repo will not be devloped any further 
-
+$\color{red}{\text{THIS REPO WILL NOT BE DEVELOPED ANY FURTHER}}$
 A simple cross-platform GUI wrapper for yt-dlp to download YouTube videos and audio tracks.
 
 
